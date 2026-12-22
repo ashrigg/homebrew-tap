@@ -1,9 +1,9 @@
 cask "ashrigg" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.0"
-  sha256 arm:   "9c1b4ccc636d983829d604346f739581ae728ffec97d7ea80a83981af3c44992",
-         intel: "2af7b81e4184272af68cf08eed74a444c1ea77c91dae3d42518e9b1651f31265"
+  version "1.0.1"
+  sha256 arm:   "c098f4430111fc22f8a3a18495fa5a3bb82ed61a714745c90ce89f8fb5555446",
+         intel: "21f8de1c10a42b3f007871461cc365957eec9c5aa15c4378403269b0824b1a39"
 
   url "https://github.com/ashrigg/ashrigg/releases/download/v#{version}/ashrigg-macos-#{arch}"
   name "Ashrigg"
